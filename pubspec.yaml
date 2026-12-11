@@ -1,0 +1,23 @@
+name: bijoy2unicode
+description: Convert Bijoy ANSI (SutonnyMJ) Bangla text to Unicode and back. Pure Dart, zero dependencies, for Flutter and every platform.
+version: 0.1.0
+repository: https://github.com/JehadurRE/bijoy2unicode-dart
+homepage: https://jehadurre.me
+issue_tracker: https://github.com/JehadurRE/bijoy2unicode-dart/issues
+topics:
+  - bangla
+  - bengali
+  - bijoy
+  - unicode
+  - text
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
+
+screenshots:
+  - description: Bijoy ANSI gibberish beside the Unicode Bangla it converts to.
+    path: doc/images/before-after.png
